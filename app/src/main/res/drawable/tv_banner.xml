@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android TV home-screen banner (320x180) for Karan TV Edition. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <!-- Deep Material 3 Expressive dark surface -->
+    <path
+        android:fillColor="#101014"
+        android:pathData="M0,0h320v180h-320z" />
+    <!-- Subtle accent glow pill behind emblem -->
+    <path
+        android:fillColor="#1E1E28"
+        android:pathData="M36,46h248a18,18 0 0,1 18,18v52a18,18 0 0,1 -18,18h-248a18,18 0 0,1 -18,-18v-52a18,18 0 0,1 18,-18z" />
+    <!-- Minimal play accent glyph -->
+    <path
+        android:fillColor="#D0BCFF"
+        android:pathData="M62,72 L62,108 L92,90 Z" />
+    <!-- Minimal geometric 'K' -->
+    <path
+        android:fillColor="#F5F3FF"
+        android:pathData="M112,72h6v36h-6z M118,90l15,-18h7l-16,18 17,18h-7z" />
+    <!-- 'A' -->
+    <path
+        android:fillColor="#F5F3FF"
+        android:pathData="M148,108l12,-36h6l12,36h-6l-2.6,-8h-12.8l-2.6,8z M159.4,94h7.2l-3.6,-12z" />
+    <!-- 'R' -->
+    <path
+        android:fillColor="#F5F3FF"
+        android:pathData="M184,72h15c6.5,0 10.5,3.8 10.5,10 0,4.8 -2.5,8.2 -6.8,9.4l7.8,16.6h-6.6l-7.2,-15.6h-6.7v15.6h-6z M190,77.5v10h8.5c3.2,0 5.2,-1.8 5.2,-5s-2,-5 -5.2,-5z" />
+    <!-- 'A' -->
+    <path
+        android:fillColor="#F5F3FF"
+        android:pathData="M214,108l12,-36h6l12,36h-6l-2.6,-8h-12.8l-2.6,8z M225.4,94h7.2l-3.6,-12z" />
+    <!-- 'N' -->
+    <path
+        android:fillColor="#F5F3FF"
+        android:pathData="M250,72h6l14,24.5V72h6v36h-6l-14,-24.5V108h-6z" />
+</vector>
